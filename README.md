@@ -1,5 +1,7 @@
 # ctn_patch for OnePlus PLF110
 
+![Project image](assets/IMG_20261003_094440.jpg)
+
 为 OnePlus PLF110 / Ace 5 Race 补回可配置的 `/proc/game_opt/task_boost/critical_task_name`，并由 daemon 根据 COSA 云控配置自动选择游戏关键线程。
 
 本项目是面向 **PLF110 / OP60F9L1 / Android 16 / MT6989** 的独立实现。目标与 [`Turbowfz/ctn_patch`](https://github.com/Turbowfz/ctn_patch) 相同，但内核适配和 v2.1.5 的 kprobe 实现是独立完成的，不依赖旧设备二进制。
